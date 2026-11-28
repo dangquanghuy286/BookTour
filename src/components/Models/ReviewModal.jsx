@@ -16,7 +16,6 @@ const ReviewModal = ({
     }));
   };
 
-  // Đóng modal khi nhấn phím Esc
   useEffect(() => {
     if (!isModalOpen) return;
     const handleEsc = (e) => {
