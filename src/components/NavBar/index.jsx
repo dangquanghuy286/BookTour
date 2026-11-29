@@ -40,7 +40,6 @@ function Header() {
 
   return (
     <header className="w-full flex flex-wrap items-center justify-between px-2 xs:px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 2xl:px-[140px] py-2 xs:py-3 sm:py-4 md:py-[15px] font-medium sticky top-0 z-[999] shadow-[0_2px_8px_rgba(0,0,0,0.1)] sm:shadow-[0_4px_12px_rgba(0,0,0,0.1)] bg-white dark:bg-slate-900 transition-all duration-300">
-      {/* Logo */}
       <div className="w-[100px] xs:w-[120px] sm:w-[140px] md:w-[160px] lg:w-[180px] xl:w-[200px] flex-shrink-0">
         <NavLink to="/" className="block">
           <img
@@ -51,7 +50,6 @@ function Header() {
         </NavLink>
       </div>
 
-      {/* Hamburger Button */}
       <button
         className="xl:hidden text-xl xs:text-2xl text-black dark:text-white p-1 hover:bg-gray-100 dark:hover:bg-slate-800 rounded-md transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[#00c0d1] focus:ring-opacity-50"
         onClick={toggleMenu}
@@ -61,7 +59,7 @@ function Header() {
         {isMenuOpen ? <FiX /> : <FiMenu />}
       </button>
 
-      {/* Menu Overlay for Mobile */}
+      {/* Menu Mobile */}
       {isMenuOpen && (
         <div
           className="xl:hidden fixed inset-0 bg-black bg-opacity-50 z-40"
@@ -110,7 +108,7 @@ function Header() {
             </NavLink>
           </li>
 
-          {/* Tour Dropdown - Updated */}
+          {/* Tour Dropdown*/}
           <li className="relative group">
             <button
               className={`${getNavLinkClass({
