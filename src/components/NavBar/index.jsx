@@ -216,7 +216,7 @@ function Header() {
             </NavLink>
           </li>
 
-          {/* Mobile: Utilities */}
+          {/* Mobile*/}
           <li className="xl:hidden pt-4 border-t border-gray-200 dark:border-slate-700 mt-4">
             <div className="flex flex-col gap-4">
               <div className="flex items-center justify-between">
@@ -238,7 +238,7 @@ function Header() {
         </ul>
       </nav>
 
-      {/* Desktop: Utilities */}
+      {/* Desktop*/}
       <div className="hidden xl:flex items-center gap-3 2xl:gap-4 flex-shrink-0">
         <Search />
         <DarkMode />
