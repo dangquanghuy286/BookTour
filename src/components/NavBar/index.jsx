@@ -126,8 +126,6 @@ function Header() {
                 />
               </span>
             </button>
-
-            {/* Desktop Tour Link */}
             <div className="hidden xl:block">
               <span
                 className={`${getNavLinkClass({
@@ -139,7 +137,6 @@ function Header() {
               </span>
             </div>
 
-            {/* Dropdown Menu */}
             <ul
               className={`
               xl:absolute xl:top-full xl:left-0 bg-white dark:bg-slate-900 xl:shadow-lg xl:rounded-md xl:border xl:border-gray-200 xl:dark:border-slate-700 min-w-[180px] sm:min-w-[200px] z-50 xl:mt-[2px] ml-4 xl:ml-0 mt-2
@@ -216,7 +213,6 @@ function Header() {
             </NavLink>
           </li>
 
-          {/* Mobile*/}
           <li className="xl:hidden pt-4 border-t border-gray-200 dark:border-slate-700 mt-4">
             <div className="flex flex-col gap-4">
               <div className="flex items-center justify-between">
@@ -238,7 +234,6 @@ function Header() {
         </ul>
       </nav>
 
-      {/* Desktop*/}
       <div className="hidden xl:flex items-center gap-3 2xl:gap-4 flex-shrink-0">
         <Search />
         <DarkMode />
