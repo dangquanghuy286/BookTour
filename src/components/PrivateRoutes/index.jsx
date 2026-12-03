@@ -5,7 +5,6 @@ import { useEffect } from "react";
 function PrivateRoutes() {
   const token = localStorage.getItem("token");
 
-  // Hiển thị alert một lần khi component mount và không có token
   useEffect(() => {
     if (!token) {
       Swal.fire({
