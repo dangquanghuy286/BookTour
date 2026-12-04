@@ -32,7 +32,6 @@ const Review = () => {
     fetchApi();
   }, []);
 
-  // Tính toán cài đặt slider
   const slidesToShow = Math.min(review.length, 3);
   const canLoop = review.length > slidesToShow;
 
@@ -45,8 +44,8 @@ const Review = () => {
     autoplay: true,
     autoplaySpeed: 3000, // Lướt mỗi 3 giây
     pauseOnHover: true,
-    cssEase: "linear", // Hiệu ứng mượt mà
-    arrows: false, // Tắt mũi tên để phù hợp với banner
+    cssEase: "linear",
+    arrows: false, // Tắt mũi tên
     responsive: [
       {
         breakpoint: 1024,
