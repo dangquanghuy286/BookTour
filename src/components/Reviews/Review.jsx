@@ -37,15 +37,15 @@ const Review = () => {
 
   const sliderSettings = {
     dots: false,
-    infinite: canLoop, // Chỉ bật infinite nếu có đủ review
-    speed: 500, // Tốc độ chuyển slide mượt mà hơn
+    infinite: canLoop,
+    speed: 500,
     slidesToShow: slidesToShow,
     slidesToScroll: 1,
     autoplay: true,
-    autoplaySpeed: 3000, // Lướt mỗi 3 giây
+    autoplaySpeed: 3000,
     pauseOnHover: true,
     cssEase: "linear",
-    arrows: false, // Tắt mũi tên
+    arrows: false,
     responsive: [
       {
         breakpoint: 1024,
