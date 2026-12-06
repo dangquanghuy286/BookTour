@@ -14,7 +14,7 @@ function Search() {
   useEffect(() => {
     const timer = setTimeout(() => {
       setDebouncedTerm(searchTerm);
-    }, 300); // Delay 300ms
+    }, 300);
 
     // Hàm cleanup để xóa timer
     return () => clearTimeout(timer);
@@ -23,7 +23,6 @@ function Search() {
   // Effect để xử lý tìm kiếm
   useEffect(() => {
     if (debouncedTerm.trim() && debouncedTerm !== "") {
-      // Chỉ điều hướng khi thực sự có từ khóa tìm kiếm
       navigate(`/tourSearch?title=${encodeURIComponent(debouncedTerm)}`);
     }
   }, [debouncedTerm, navigate]);
