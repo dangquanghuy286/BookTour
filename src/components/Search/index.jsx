@@ -5,8 +5,8 @@ const { CiSearch } = icons;
 
 // Component Search với chức năng debounce
 function Search() {
-  const [searchTerm, setSearchTerm] = useState(""); // Từ khóa tìm kiếm hiện tại
-  const [debouncedTerm, setDebouncedTerm] = useState(""); // Từ khóa sau khi debounce
+  const [searchTerm, setSearchTerm] = useState("");
+  const [debouncedTerm, setDebouncedTerm] = useState("");
 
   const navigate = useNavigate();
 
