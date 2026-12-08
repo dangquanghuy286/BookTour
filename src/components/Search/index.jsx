@@ -50,7 +50,7 @@ function Search() {
   //   [navigate]
   // );
 
-  // Giao diện form tìm kiếm
+  
   return (
     <form
       onSubmit={handleSearch}
