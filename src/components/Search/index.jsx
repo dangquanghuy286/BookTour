@@ -20,7 +20,6 @@ function Search() {
     return () => clearTimeout(timer);
   }, [searchTerm]);
 
-  // Effect để xử lý tìm kiếm
   useEffect(() => {
     if (debouncedTerm.trim() && debouncedTerm !== "") {
       navigate(`/tourSearch?title=${encodeURIComponent(debouncedTerm)}`);
@@ -36,7 +35,7 @@ function Search() {
     }
   };
 
-  // // Phương án khác: Sử dụng useCallback
+  // useCallback
   // const debouncedSearch = useCallback(
   //   (term) => {
   //     const timer = setTimeout(() => {
@@ -50,7 +49,6 @@ function Search() {
   //   [navigate]
   // );
 
-  
   return (
     <form
       onSubmit={handleSearch}

@@ -18,7 +18,6 @@ const StarRating = ({ onRatingChange }) => {
             onMouseEnter={() => setHover(starValue)} // khi đưa chuột vào hiển thị
             onMouseLeave={() => setHover(0)} // khi rời đi reset hover = 0
             className={`text-4xl cursor-pointer ${hover >= starValue || rating >= starValue ? "text-yellow-500" : "text-gray-400"}`}
-            // khi hover và chọn sao thì màu vàng còn ch có gì màu xám
           />
         );
       })}
