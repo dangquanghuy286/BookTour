@@ -17,7 +17,6 @@ const AdditionalTerms = () => {
         </h2>
 
         <div className="space-y-6">
-          {/* Quy định về thanh toán */}
           <div>
             <h3 className="mb-3 font-semibold text-[#00c0d1]">
               Quy Định Về Thanh Toán:
@@ -47,7 +46,6 @@ const AdditionalTerms = () => {
             </ul>
           </div>
 
-          {/* Quyền lợi khách hàng */}
           <div>
             <h3 className="mb-3 font-semibold text-[#00c0d1]">
               Quyền Lợi Khách Hàng:
@@ -79,7 +77,6 @@ const AdditionalTerms = () => {
             </ul>
           </div>
 
-          {/* Trách nhiệm khách hàng */}
           <div>
             <h3 className="mb-3 font-semibold text-[#00c0d1]">
               Trách Nhiệm Của Khách Hàng:
@@ -108,7 +105,6 @@ const AdditionalTerms = () => {
             </ul>
           </div>
 
-          {/* Điều khoản khác */}
           <div>
             <h3 className="mb-3 font-semibold text-[#00c0d1]">
               Các Điều Khoản Khác:
