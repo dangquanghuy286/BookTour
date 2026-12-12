@@ -264,7 +264,6 @@ const TourBookedList = ({ bookings }) => {
                   {/* Divider */}
                   <hr className="my-3 sm:my-4 lg:my-5 border-gray-200 dark:border-gray-700" />
 
-                  {/* Action Button */}
                   {booking.booking_status === "COMPLETED" && (
                     <div className="flex justify-start">
                       <Link
