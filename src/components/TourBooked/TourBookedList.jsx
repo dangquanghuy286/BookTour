@@ -246,7 +246,7 @@ const TourBookedList = ({ bookings }) => {
                     </div>
                   </div>
 
-                  {/* Special Requests */}
+                  
                   {/* 
                   {booking.special_requests && (
                     <div className="pt-2 sm:pt-3">
@@ -261,7 +261,7 @@ const TourBookedList = ({ bookings }) => {
                   )}
                   */}
 
-                  {/* Divider */}
+                  
                   <hr className="my-3 sm:my-4 lg:my-5 border-gray-200 dark:border-gray-700" />
 
                   {booking.booking_status === "COMPLETED" && (
