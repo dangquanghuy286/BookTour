@@ -39,7 +39,6 @@ const PAYMENT_METHOD_MAP = {
   VNPAY: "VNPAY",
 };
 
-// Component con để tránh lặp lại đoạn <p><strong>...</strong>...</p>
 const InfoRow = ({ label, children }) => (
   <p className="text-sm">
     <strong className="text-[#00c0d1]">{label}:</strong> {children}
@@ -47,9 +46,6 @@ const InfoRow = ({ label, children }) => (
 );
 
 const TourBookedInfo = ({ data }) => {
-  // Hooks luôn phải được gọi vô điều kiện (rules-of-hooks) -> useMemo đặt
-  // TRƯỚC early return bên dưới. Dùng optional chaining/`?? {}` để an toàn
-  // khi data chưa có.
   const computed = useMemo(() => {
     if (!data) return null;
 
