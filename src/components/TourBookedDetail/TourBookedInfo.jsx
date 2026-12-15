@@ -66,7 +66,7 @@ const TourBookedInfo = ({ data }) => {
 
     const finalPrice = Number(data.total_price) || 0;
     const tax = 0;
-    // Tránh chia cho 0 khi originalPrice = 0
+
     const taxPercent =
       tax > 0 && originalPrice > 0
         ? ((tax / originalPrice) * 100).toFixed(2)
@@ -190,7 +190,6 @@ const TourBookedInfo = ({ data }) => {
             </div>
           </div>
 
-          {/* Thông tin bổ sung */}
           <div className="mb-6 rounded-md bg-blue-50 p-4 dark:bg-slate-700">
             <InfoRow label="Yêu cầu đặc biệt">
               {data.special_requests || "Không có yêu cầu đặc biệt"}
