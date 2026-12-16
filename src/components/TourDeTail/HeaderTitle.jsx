@@ -29,7 +29,6 @@ const HeaderTitle = ({ tour }) => {
       </div>
 
       <div className="flex flex-col items-end gap-3 bg-white dark:bg-slate-900 p-4 rounded-xl min-w-[300px]">
-        {/* Giá */}
         <div className="text-lg sm:text-xl md:text-2xl font-bold text-[#00c0d1]">
           {tour.price_adult?.toLocaleString("vi-VN")}/khách
         </div>

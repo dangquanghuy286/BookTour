@@ -54,7 +54,7 @@ const AddComment = ({ tour }) => {
     try {
       setIsSubmitting(true);
 
-      // Tạo dữ liệu đánh giá
+    
       const data = {
         tour_id: tour.id,
         user_id: user_id,
