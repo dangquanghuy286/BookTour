@@ -27,7 +27,6 @@ const TourReview = ({ tour }) => {
 
         <div className="flex">
           <div className="flex flex-col sm:flex-row sm:items-start border border-gray-300 dark:border-slate-700 rounded-2xl p-6 w-full max-w-5xl bg-white dark:bg-slate-900 shadow-[0_1px_4px_rgba(0,0,0,0.16)]">
-            {/* Average rating */}
             <div className="flex items-center space-x-2 sm:pr-6 sm:border-r border-gray-200 dark:border-slate-700 mb-4 sm:mb-0 min-h-[3rem]">
               <span className="text-3xl font-bold text-[#00c0d1]">
                 {average.toFixed(1)}
@@ -38,7 +37,6 @@ const TourReview = ({ tour }) => {
               </span>
             </div>
 
-            {/* Rating breakdown */}
             <div className="flex flex-col flex-1 sm:pl-6 space-y-1 w-full">
               {total === 0 ? (
                 <p className="text-sm text-gray-500 dark:text-gray-400">

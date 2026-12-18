@@ -32,7 +32,7 @@ const TourConTent = ({ tour }) => {
               ))}
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10">
-              {/* Card: Bao gồm */}
+              
               <div className="w-full p-5 border border-gray-300 shadow-[0_1px_4px_rgba(0,0,0,0.16)] rounded-xl bg-white dark:bg-slate-900 ">
                 <h1 className="text-2xl font-semibold text-[#00c0d1]">
                   Bao gồm
@@ -46,7 +46,7 @@ const TourConTent = ({ tour }) => {
                   ))}
                 </div>
               </div>
-              {/* Card: Không bao gồm */}
+          
               <div className="w-full p-5 border border-gray-300 shadow-[0_1px_4px_rgba(0,0,0,0.16)] rounded-xl bg-white dark:bg-slate-900 ">
                 <h1 className="text-2xl font-semibold text-[#00c0d1]">
                   Không bao gồm
