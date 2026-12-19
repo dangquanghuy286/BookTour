@@ -20,9 +20,6 @@ const TourReviewCustomer = ({ tour }) => {
 
   const userInfo = parseInt(localStorage.getItem("user_id"), 10) || null;
 
-  /**
-   * Đóng / mở menu thao tác của review
-   */
   const toggleMenu = (index) => {
     setOpenMenuIndex((prevIndex) => (prevIndex === index ? null : index));
   };
@@ -152,9 +149,6 @@ const TourReviewCustomer = ({ tour }) => {
     }
   };
 
-  /**
-   * Xóa review
-   */
   const handleDelete = async (reviewId) => {
     if (isLoading) return;
 
@@ -266,7 +260,6 @@ const TourReviewCustomer = ({ tour }) => {
         </div>
       </div>
 
-      {/* Edit Review Modal */}
       <ReviewModal
         isModalOpen={isModalOpen}
         closeModal={closeModal}
