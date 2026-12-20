@@ -35,7 +35,6 @@ const TourSidebar = ({ tour }) => {
 
   return (
     <div className="flex flex-col gap-6">
-      {/* Phần Tour Booking */}
       <div
         data-aos="fade-up"
         className="bg-white dark:bg-slate-900 dark:text-white border border-gray-300 rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.16)] w-full p-5"
