@@ -133,7 +133,7 @@ const ChangePass = () => {
         const res = await putChangeInfo(userId, data);
         if (res.status === 200) {
           Swal.fire("Thành Công", "Đổi Mật Khẩu Thành Công!", "success");
-          // Xóa dữ liệu người dùng cũ và chuyển về trang đăng nhập
+
           setFormData({
             currentPassword: "",
             newPassword: "",
@@ -170,7 +170,6 @@ const ChangePass = () => {
     }
   };
 
-  // Nếu không có userId thì hiển thị thông báo lỗi
   if (!userId) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-white px-4 font-sans lg:col-span-8 dark:bg-slate-900 dark:text-white">
