@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import BlogCard from "../../components/Blogs";
 import LoadingSpinner from "../../components/LoadingSniper";
 import ErrorMessage from "../../components/ErrorMessage";
-import EntriesFilter from "../../components/Pagination"; // Thêm EntriesFilter
+import EntriesFilter from "../../components/Pagination";
 import { getBlog } from "../../services/BlogService";
 
 function Blog({ blogs = null, showPagination = true }) {
@@ -10,7 +10,7 @@ function Blog({ blogs = null, showPagination = true }) {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   const [currentPage, setCurrentPage] = useState(0); // Trang hiện tại
-  const [totalPages, setTotalPages] = useState(0); // Tổng số trang
+  const [totalPages, setTotalPages] = useState(0);
   const limit = 6; // Số blog mỗi trang
 
   useEffect(() => {

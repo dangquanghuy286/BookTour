@@ -129,7 +129,7 @@ const ChangePass = () => {
       };
       try {
         setLoading(true);
-        // Gửi request đổi mật khẩu đến server
+      
         const res = await putChangeInfo(userId, data);
         if (res.status === 200) {
           Swal.fire("Thành Công", "Đổi Mật Khẩu Thành Công!", "success");
