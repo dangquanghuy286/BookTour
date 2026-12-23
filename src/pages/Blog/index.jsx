@@ -9,7 +9,7 @@ function Blog({ blogs = null, showPagination = true }) {
   const [data, setData] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
-  const [currentPage, setCurrentPage] = useState(0); // Trang hiện tại
+  const [currentPage, setCurrentPage] = useState(0);
   const [totalPages, setTotalPages] = useState(0);
   const limit = 6; // Số blog mỗi trang
 
@@ -20,10 +20,9 @@ function Blog({ blogs = null, showPagination = true }) {
         setError(null);
 
         if (blogs) {
-          // Nếu có prop blogs (dữ liệu tĩnh)
           const mappedBlogs = blogs.map((blog) => ({
             ...blog,
-            id: blog.blogId || blog.id, // Ánh xạ blogId thành id
+            id: blog.blogId || blog.id,
           }));
           setData(mappedBlogs);
           setTotalPages(1); // Không cần phân trang cho dữ liệu tĩnh
@@ -38,7 +37,7 @@ function Blog({ blogs = null, showPagination = true }) {
           if (res.data && Array.isArray(res.data.blogs)) {
             const mappedBlogs = res.data.blogs.map((blog) => ({
               ...blog,
-              id: blog.blogId || blog.id, // Ánh xạ blogId thành id
+              id: blog.blogId || blog.id,
             }));
             setData(mappedBlogs);
             setTotalPages(res.data.totalPages || 0);
@@ -93,7 +92,7 @@ function Blog({ blogs = null, showPagination = true }) {
               <div
                 key={blog.blogId}
                 data-aos="fade-up"
-                data-aos-delay={index * 100} // delay tăng dần theo index
+                data-aos-delay={index * 100}
                 data-aos-duration="600"
               >
                 <BlogCard key={blog.id} blog={blog} />
