@@ -39,7 +39,6 @@ const Booking = () => {
           <LoadingSpinner message="Đang tải..." />
         ) : (
           <div className="flex flex-col lg:flex-row gap-6">
-            {/* Left content: Payment Info + Method */}
             <div className="w-full lg:w-2/3 bg-white dark:bg-slate-950 rounded-2xl p-6 border border-gray-300 dark:text-white">
               {error && <p className="text-red-500 mb-4">{error}</p>}
               <PaymentInfo
@@ -68,7 +67,6 @@ const Booking = () => {
               <PaymentCheckbox agreed={agreed} setAgreed={setAgreed} />
             </div>
 
-            {/* Right content: Sidebar */}
             <div className="w-full lg:w-1/3 rounded-2xl dark:bg-slate-950 p-6 border border-gray-300 dark:text-white">
               <PaymentSidebar
                 agreed={agreed}

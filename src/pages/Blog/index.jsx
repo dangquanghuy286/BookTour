@@ -11,7 +11,7 @@ function Blog({ blogs = null, showPagination = true }) {
   const [error, setError] = useState(null);
   const [currentPage, setCurrentPage] = useState(0);
   const [totalPages, setTotalPages] = useState(0);
-  const limit = 6; // Số blog mỗi trang
+  const limit = 6;
 
   useEffect(() => {
     const fetchApi = async () => {
@@ -25,7 +25,7 @@ function Blog({ blogs = null, showPagination = true }) {
             id: blog.blogId || blog.id,
           }));
           setData(mappedBlogs);
-          setTotalPages(1); // Không cần phân trang cho dữ liệu tĩnh
+          setTotalPages(1);
         } else {
           // Gọi API để lấy dữ liệu
           const res = await getBlog(currentPage, limit);
@@ -85,7 +85,6 @@ function Blog({ blogs = null, showPagination = true }) {
             message="Chưa có bài viết nào được đăng."
           />
         ) : (
-          // Điều chỉnh grid để có ít cột hơn, card sẽ rộng hơn
           <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
             {" "}
             {data.map((blog, index) => (
