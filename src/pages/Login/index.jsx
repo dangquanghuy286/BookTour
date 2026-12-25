@@ -128,7 +128,6 @@ const Login = () => {
           Đăng Nhập
         </h2>
         <form className="flex flex-col space-y-6" onSubmit={handleSubmit}>
-          {/* Tên đăng nhập */}
           <div className="relative">
             <div className="absolute left-3 top-0 h-12 flex items-center">
               <FaUserAlt className="text-[#00c0d1]" />
@@ -150,7 +149,6 @@ const Login = () => {
             )}
           </div>
 
-          {/* Mật khẩu */}
           <div className="relative">
             <InputPassword
               value={password}
@@ -164,7 +162,6 @@ const Login = () => {
             )}
           </div>
 
-          {/* Ghi nhớ và Quên mật khẩu */}
           <div className="flex items-center justify-between text-sm text-[#00c0d1]">
             <label className="flex items-center space-x-2">
               <input type="checkbox" className="accent-cyan-300 rounded" />
@@ -177,7 +174,6 @@ const Login = () => {
             </Link>
           </div>
 
-          {/* Submit */}
           <button
             type="submit"
             disabled={loading}
