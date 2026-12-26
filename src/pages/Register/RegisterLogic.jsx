@@ -78,7 +78,6 @@ const RegisterLogic = () => {
   };
 
   const handleSubmit = async (e) => {
-    // Tranh load lai trang
     e.preventDefault();
     if (!validateForm()) return;
 

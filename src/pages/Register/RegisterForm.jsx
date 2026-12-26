@@ -42,7 +42,7 @@ const RegisterForm = ({
           )}
         </div>
 
-        {/* Username */}
+        
         <div className="relative">
           <div className="absolute left-3 top-0 h-12 flex items-center">
             <FaUserAlt className="text-[#00c0d1]" />
@@ -62,7 +62,7 @@ const RegisterForm = ({
           )}
         </div>
 
-        {/* Full Name */}
+    
         <div className="relative">
           <div className="absolute left-3 top-0 h-12 flex items-center">
             <FaUserAlt className="text-[#00c0d1]" />
@@ -82,14 +82,14 @@ const RegisterForm = ({
           )}
         </div>
 
-        {/* Phone Number */}
+        
         <div className="relative">
           <div className="absolute left-3 top-0 h-12 flex items-center">
             <FaPhone className="text-[#00c0d1]" />
           </div>
           <input
             type="tel"
-            name="phoneNumber" // Changed from phone_number to phoneNumber
+            name="phoneNumber" 
             placeholder="Số Điện Thoại"
             value={formData.phoneNumber}
             onChange={handleChange}

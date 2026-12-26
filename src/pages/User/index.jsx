@@ -33,7 +33,7 @@ const UserForm = () => {
   useEffect(() => {
     if (!userInfo || userInfo.status !== 200 || !userInfo.data) {
       setError(
-        "Không thể tải dữ liệu người dùng. Vui lòng kiểm tra kết nối hoặc thử lại sau."
+        "Không thể tải dữ liệu người dùng. Vui lòng kiểm tra kết nối hoặc thử lại sau.",
       );
       return;
     }
@@ -59,7 +59,7 @@ const UserForm = () => {
     }
   }, [userInfo]);
 
-  // Cleanup blob URL khi tempImage thay đổi hoặc component unmount
+  // Cleanup blob URL
   useEffect(() => {
     return () => {
       if (tempImage && tempImage.startsWith("blob:")) {
@@ -68,7 +68,7 @@ const UserForm = () => {
     };
   }, [tempImage]);
 
-  // Xử lý khi chọn ảnh mới: tạo blob URL mới và cleanup blob cũ
+  // Xử lý khi chọn ảnh mới
   const handleImgChange = (e) => {
     if (e.target.files && e.target.files[0]) {
       const file = e.target.files[0];
@@ -113,7 +113,7 @@ const UserForm = () => {
           await Swal.fire(
             "Thành công",
             "Cập nhật ảnh đại diện thành công",
-            "success"
+            "success",
           );
           refreshUserInfo();
         } else {
@@ -125,7 +125,7 @@ const UserForm = () => {
         Swal.fire(
           "Lỗi",
           "Số điện thoại không hợp lệ. Vui lòng nhập đúng định dạng!",
-          "error"
+          "error",
         );
         setLoading(false);
         return;
