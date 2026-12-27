@@ -59,7 +59,6 @@ const UserForm = () => {
     }
   }, [userInfo]);
 
-  // Cleanup blob URL
   useEffect(() => {
     return () => {
       if (tempImage && tempImage.startsWith("blob:")) {
@@ -68,7 +67,6 @@ const UserForm = () => {
     };
   }, [tempImage]);
 
-  // Xử lý khi chọn ảnh mới
   const handleImgChange = (e) => {
     if (e.target.files && e.target.files[0]) {
       const file = e.target.files[0];
