@@ -12,7 +12,6 @@ const BackToTop = () => {
       const docHeight =
         document.documentElement.scrollHeight - window.innerHeight;
 
-      // Calculate scroll percentage
       const progress =
         docHeight > 0 ? Math.min((scrollTop / docHeight) * 100, 100) : 0;
 
@@ -37,7 +36,6 @@ const BackToTop = () => {
     });
   };
 
-  // Convert percentage to degrees
   const progressAngle = (scrollProgress / 100) * 360;
 
   return (
@@ -65,7 +63,6 @@ const BackToTop = () => {
       aria-label="Back to top"
       title="Back to top"
     >
-      {/* Progress ring */}
       <span
         className="absolute inset-0 rounded-full pointer-events-none"
         style={{
@@ -79,7 +76,6 @@ const BackToTop = () => {
         }}
       />
 
-      {/* Inner circle */}
       <span
         className="
           absolute inset-[3px]
