@@ -21,7 +21,6 @@ const BackToTop = () => {
 
     window.addEventListener("scroll", handleScroll, { passive: true });
 
-    // Initial calculation
     handleScroll();
 
     return () => {
