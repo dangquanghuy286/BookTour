@@ -30,10 +30,8 @@ const BannerSlider = ({ banners = [] }) => {
         {banners.map((banner) => (
           <div key={banner.id} className="outline-none">
             <div className="relative w-full group overflow-hidden">
-              {/* Overlay gradient */}
               <div className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
 
-              {/* Image */}
               <img
                 src={banner.imageUrl}
                 alt={banner.title || "Banner"}
@@ -49,7 +47,7 @@ const BannerSlider = ({ banners = [] }) => {
                 "
               />
 
-              {/* Content */}
+      
               <div className="absolute left-5 bottom-5 sm:left-8 sm:bottom-8 z-20 max-w-[60%] sm:max-w-[55%]">
                 <h2 className="text-base sm:text-xl md:text-3xl font-bold mb-3 leading-snug">
                   <span className="bg-gradient-to-r from-amber-200 via-yellow-300 to-orange-400 bg-clip-text text-transparent drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)]">

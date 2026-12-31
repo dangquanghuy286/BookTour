@@ -57,7 +57,7 @@ const BlogDetail = () => {
               </div>
             </div>
 
-            {/* Featured image */}
+          
             <div className="mb-6 sm:mb-8 lg:mb-10">
               <img
                 src={
