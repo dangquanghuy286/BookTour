@@ -70,7 +70,7 @@ const BlogDetail = () => {
             </div>
           </div>
 
-          {/* Content section */}
+        
           <div className="px-6 sm:px-8 lg:px-10 pb-6 sm:pb-8 lg:pb-10">
             <div className="prose prose-sm sm:prose-base lg:prose-lg dark:prose-invert max-w-none">
               <div className="text-gray-700 dark:text-gray-300 leading-relaxed">
@@ -87,7 +87,7 @@ const BlogDetail = () => {
           </div>
         </article>
 
-        {/* Back button */}
+  
         <div className="mt-8 text-center">
           <GoBack />
         </div>
