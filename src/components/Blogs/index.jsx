@@ -11,7 +11,7 @@ const BlogCard = ({ blog, size = "default", left = false }) => {
     year: "numeric",
   });
 
-  // Size classes - Loại bỏ max-width để card có thể rộng theo grid
+  // Size classes 
   const sizeClasses =
     size === "small"
       ? "w-full max-w-sm"
@@ -39,7 +39,7 @@ const BlogCard = ({ blog, size = "default", left = false }) => {
         </Link>
       </div>
 
-      {/* Content Section */}
+    
       <div className="flex-grow p-4 mt-4 space-y-4">
         <Link
           to={`/blogs/${blog.id}`}
